@@ -8,19 +8,7 @@
 ## 🚀 Sobre mim
 Técnico em Desenvolvimento de Sistemas pela ETEC e estudante de Ciência da Computação na FECAP.  
 Trabalhei como desenvolvedor back-end júnior numa fintech, com Kotlin, Kafka e AWS, e antes disso com automações e integrações via API na Saint-Gobain.  
-Gosto de criar sistemas práticos que resolvem problemas reais, de automação e de desenvolvimento de jogos.
-
-🔭 Atualmente construindo um **Mini Core Banking** em C# e .NET, no programa de mentoria back-end Tatu's Lab.
-
----
-
-## 📌 Projetos em destaque
-
-| Projeto | Descrição | Stack |
-|---|---|---|
-| [**Dashbird**](https://github.com/2026-2-NCC4/Projeto9) · [app](https://projeto9-qniy57reztrsml8iankmqj.streamlit.app/) | Plataforma de análise financeira feita em parceria com a CTI, com pipeline de dados, testes de qualidade e regressão | Python, pandas, Streamlit, PostgreSQL |
-| [**AlongApp**](https://github.com/2026-1-NCC3/Projeto4) | Sistema de acompanhamento fisioterapêutico com web, app Android e API, feito com uma clínica parceira | React, Node.js, Express, Java, SQLite |
-| **Mini Core Banking** | Core bancário simplificado para portfólio (em desenvolvimento) | C#, .NET |
+Gosto de criar sistemas práticos que resolvem problemas reais e de automação.
 
 ---
 
@@ -30,7 +18,6 @@ Gosto de criar sistemas práticos que resolvem problemas reais, de automação e
 🤖 Automação e scripts  
 📊 Dados  
 🌐 Desenvolvimento Web  
-🎮 Desenvolvimento de jogos  
 
 ---
 
